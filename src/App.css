@@ -1,0 +1,131 @@
+.Size{
+  padding: 0px 112px;
+}
+body{
+  background-color: #02012C;
+  color:white;
+}
+.Header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    
+}
+h2{
+  text-align: center;
+  
+}
+.Search{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+input{
+  width:700px;
+  padding: 15px 15px;
+  background-color: #302F4A;
+  color:white;
+  border-radius: 10px;
+  border: none;
+}
+button{
+  padding: 0px 25px;
+  background-color: #4658D9;
+  color: white;
+  border-radius: 10px;
+  border:none;
+}
+.display {
+  display: block;
+  width:730px;
+  height:200px;
+  margin-top: 30px;
+  border-radius: 15px;
+  background-color: #4658D9;
+}
+.Boxes{
+  display:flex;
+  gap: 17px;
+}
+.FirstBox{
+  background-color: #302F4A;
+  margin-top: 20px;
+  width: 170px;
+  height: 110px;
+  border-radius: 15px;
+}
+.SecondBox{
+  background-color: #302F4A;
+  margin-top: 20px;
+  width: 170px;
+  height: 110px;
+  border-radius: 15px;
+ 
+}
+.ThirdBox{
+  background-color: #302F4A;
+  margin-top: 20px;
+  width: 170px;
+  height: 110px;
+  border-radius: 15px;
+ 
+}
+.FourthBox{
+  background-color: #302F4A;
+  margin-top: 20px;
+  width: 170px;
+  height: 110px;
+  border-radius: 15px;
+ 
+}
+.DailyForecast{
+  display:flex;
+  gap: 10px;
+}
+.First{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Second{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Third{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Fourth{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Fifth{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Sixth{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.Seventh{
+  background-color: #302F4A;
+  width: 95px;
+  height: 150px;
+  border-radius: 15px;
+}
+.SideBar{
+  border: 2px solid red;
+  margin-top: 10px;
+  
+}
